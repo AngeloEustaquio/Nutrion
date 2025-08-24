@@ -1,0 +1,380 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: linear-gradient(to bottom, #7aff7b, #33b6ff);
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* Todo: Phone */
+@media screen and (max-width: 600px) {
+  header {
+    width: 95%;
+    border-radius: 15px;
+    justify-content: center;
+    display: flex;
+  }
+  .header-title {
+    background: linear-gradient(
+      to right bottom,
+      #0051ff,
+      #ff00f2
+    ); /* your gradient */
+    background-clip: text; /* clips gradient to text */
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 2rem 10px 0;
+    font-family: sans-serif;
+    justify-self:center;
+    display:flex;
+    font-weight: 700;
+
+  }
+  .carb-card {
+    margin: 5.5rem 0 2rem;
+    width: 320px;
+    background: linear-gradient(to bottom left, #7aff7b, #33b6ff);
+    z-index: 1;
+    border-radius: 10px;
+    height: auto;
+    justify-self: center;
+    text-align: center;
+    animation-name: animation;
+    animation-duration: 1000ms;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    padding: 10px 10px 5px;
+  }
+  .font {
+    font-weight: 800;
+    font-family: sans-serif;
+  }
+  @keyframes animation {
+    0% {
+      box-shadow: 10px 10px 25px #7aff7b, 2px 5px 15px #33b6ff;
+    }
+    50% {
+      box-shadow: -10px -10px 25px #7aff7b, -2px -5px 15px #33b6ff;
+    }
+    100% {
+      box-shadow: 10px 10px 25px #7aff7b, 2px 5px 15px #33b6ff;
+    }
+  }
+  img {
+    width: 100px;
+  }
+  figcaption {
+    font-size: 1.2rem;
+  }
+  input {
+    width: 270px;
+    margin: 10px 0 0;
+    height: 35px;
+    padding: 5px;
+    border-radius: 10px;
+    background: linear-gradient(to bottom left, #7aff7b, #33b6ff);
+    border: #7aff7b 1px solid;
+  }
+  #btn {
+    width: 80px;
+    height: 25px;
+    margin: 15px 0 0;
+    border-radius: 5px;
+    border: solid 1px;
+    background: linear-gradient(to top left, #7aff7b, #33b6ff);
+  }
+  .result {
+    margin: 15px 0 15px;
+    font-family: sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+/*Todo: Tablet */
+@media screen and (max-width: 1024px) {
+  header {
+    width: 95%;
+    border-radius: 15px;
+    justify-content: center;
+    display: flex;
+  }
+  .header-title {
+    background: linear-gradient(
+      to right bottom,
+      #0051ff,
+      #ff00f2
+    ); /* your gradient */
+    background-clip: text; /* clips gradient to text */
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 2rem 10px 0;
+    font-family: sans-serif;
+    justify-self:center;
+    display:flex;
+    font-weight: 700;
+
+  }
+  .carb-card {
+    margin: 5.5rem 0 2rem;
+    width: 320px;
+    background: linear-gradient(to bottom left, #7aff7b, #33b6ff);
+    z-index: 1;
+    border-radius: 10px;
+    height: auto;
+    justify-self: center;
+    text-align: center;
+    animation-name: animation;
+    animation-duration: 1000ms;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    padding: 10px 10px 5px;
+  }
+  .font {
+    font-weight: 800;
+    font-family: sans-serif;
+  }
+  @keyframes animation {
+    0% {
+      box-shadow: 10px 10px 25px #7aff7b, 2px 5px 15px #33b6ff;
+    }
+    50% {
+      box-shadow: -10px -10px 25px #7aff7b, -2px -5px 15px #33b6ff;
+    }
+    100% {
+      box-shadow: 10px 10px 25px #7aff7b, 2px 5px 15px #33b6ff;
+    }
+  }
+  img {
+    width: 100px;
+  }
+  figcaption {
+    font-size: 1.2rem;
+  }
+  input {
+    width: 270px;
+    margin: 10px 0 0;
+    height: 35px;
+    padding: 5px;
+    border-radius: 10px;
+    background: linear-gradient(to bottom left, #7aff7b, #33b6ff);
+    border: #7aff7b 1px solid;
+  }
+  #btn {
+    width: 80px;
+    height: 25px;
+    margin: 15px 0 0;
+    border-radius: 5px;
+    border: solid 1px;
+    background: linear-gradient(to top left, #7aff7b, #33b6ff);
+  }
+  .result {
+    margin: 15px 0 15px;
+    font-family: sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+/* todo: Laptop */
+@media screen and (max-width: 1440px) {
+  header {
+    width: 95%;
+    border-radius: 15px;
+    justify-self: center;
+    display: flex;
+  }
+  .header-title {
+    background: linear-gradient(
+      to right bottom,
+      #0051ff,
+      #ff00f2
+    ); /* your gradient */
+    background-clip: text; /* clips gradient to text */
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 2rem 10px 0;
+    font-family: sans-serif;
+    justify-self:center;
+    display:flex;
+    font-weight: 700;
+
+  }
+  .carb-card {
+    margin: 5.5rem 0 2rem;
+    width: 320px;
+    background: linear-gradient(to bottom left, #7aff7b, #33b6ff);
+    z-index: 1;
+    border-radius: 10px;
+    height: auto;
+    justify-self: center;
+    text-align: center;
+    animation-name: animation;
+    animation-duration: 1000ms;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    padding: 10px 10px 5px;
+  }
+  .font {
+    font-weight: 800;
+    font-family: sans-serif;
+  }
+  @keyframes animation {
+    0% {
+      box-shadow: 10px 10px 25px #7aff7b, 2px 5px 15px #33b6ff;
+    }
+    50% {
+      box-shadow: -10px -10px 25px #7aff7b, -2px -5px 15px #33b6ff;
+    }
+    100% {
+      box-shadow: 10px 10px 25px #7aff7b, 2px 5px 15px #33b6ff;
+    }
+  }
+  img {
+    width: 100px;
+  }
+  figcaption {
+    font-size: 1.2rem;
+  }
+  input {
+    width: 270px;
+    margin: 10px 0 0;
+    height: 35px;
+    padding: 5px;
+    border-radius: 10px;
+    background: linear-gradient(to bottom left, #7aff7b, #33b6ff);
+    border: #7aff7b 1px solid;
+  }
+  #btn {
+    width: 80px;
+    height: 25px;
+    margin: 15px 0 0;
+    border-radius: 5px;
+    border: solid 1px;
+    background: linear-gradient(to top left, #7aff7b, #33b6ff);
+  }
+  .result {
+    margin: 15px 0 15px;
+    font-family: sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+/*Todo: Desktop */
+@media screen and (min-width: 1441px) {
+  header {
+    width: 95%;
+    border-radius: 15px;
+    justify-content: center;
+    display: flex;
+  }
+  .header-title {
+    background: linear-gradient(
+      to right bottom,
+      #0051ff,
+      #ff00f2
+    ); /* your gradient */
+    background-clip: text; /* clips gradient to text */
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 2rem 10px 0;
+    font-family: sans-serif;
+    font-weight: 700;
+
+  }
+  .carb-card {
+    margin: 5.5rem 0 2rem;
+    width: 320px;
+    background: linear-gradient(to bottom left, #7aff7b, #33b6ff);
+    z-index: 1;
+    border-radius: 10px;
+    height: auto;
+    justify-self: center;
+    text-align: center;
+    animation-name: animation;
+    animation-duration: 1000ms;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    padding: 10px 10px 5px;
+  }
+  .font {
+    font-weight: 800;
+    font-family: sans-serif;
+  }
+  @keyframes animation {
+    0% {
+      box-shadow: 10px 10px 25px #7aff7b, 2px 5px 15px #33b6ff;
+    }
+    50% {
+      box-shadow: -10px -10px 25px #7aff7b, -2px -5px 15px #33b6ff;
+    }
+    100% {
+      box-shadow: 10px 10px 25px #7aff7b, 2px 5px 15px #33b6ff;
+    }
+  }
+  img {
+    width: 100px;
+  }
+  figcaption {
+    font-size: 1.2rem;
+  }
+  input {
+    width: 270px;
+    margin: 10px 0 0;
+    height: 35px;
+    padding: 5px;
+    border-radius: 10px;
+    background: linear-gradient(to bottom left, #7aff7b, #33b6ff);
+    border: #7aff7b 1px solid;
+  }
+  #btn {
+    width: 80px;
+    height: 25px;
+    margin: 15px 0 0;
+    border-radius: 5px;
+    border: solid 1px;
+    background: linear-gradient(to top left, #7aff7b, #33b6ff);
+  }
+  .result {
+    margin: 15px 0 15px;
+    font-family: sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}

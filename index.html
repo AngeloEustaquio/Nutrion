@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrion</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js">
+    </script>
+</head>
+<body>
+    <header>
+        <p class="header-title"> This website will help you to convert the grams or mass of nutrition onto 
+            calories to help you tract precisely your intake. </p>
+    </header>
+    <main>
+        <div class="carb-card">
+            <h1 class="font">Carbohydrates</h1>
+            <figure>
+                <img src="img/vegetable-removebg-preview.png"/>
+                <figcaption>Carbohydrates is good for energy, 
+                    and we should eat it.</figcaption>    
+            </figure>
+            <input type="text" placeholder="Carbohydrates" id="carb">
+            <button id="btn" onclick="calculate()" >Calculate</button>
+            <p class="result" id="result_carb"></p>
+        </div>
+
+        <div class="carb-card">
+            <h1 class="font">Protein</h1>
+            <figure>
+                <img src="img/chicken-removebg-preview.png"/>
+                <figcaption>Protein help's our body to heal from physical work, and we should take substantial protein everyday </figcaption>    
+            </figure>
+            <input type="text" placeholder="Carbohydrates" id="protein">
+            <button id="btn" onclick="calculate()" >Calculate</button>
+            <p class="result" id="result_protein"></p>
+        </div>
+ 
+        <div class="carb-card">
+            <h1 class="font">Fats</h1>
+            <figure>
+                <img src="img/oil-removebg-preview.png"/>
+                <figcaption> Fat is high on calories, and watch out your intake.</figcaption>    
+            </figure>
+            <input type="text" placeholder="Carbohydrates" id="fat">
+            <button id="btn" onclick="calculate()" >Calculate</button>
+            <p class="result" id="result_fat"></p>
+        </div>        
+    </main>
+</body>
+</html>
